@@ -1,0 +1,15 @@
+/* =================================
+   FILE: Current.css
+   Mô tả: Style riêng cho trang current.html
+   ================================= */
+
+/* Ghi đè ảnh nền Hero cho trang này */
+.hero {
+  background-image: url(../img/2018-0402hvnn002.jpg);
+}
+
+/* Tất cả các style khác cho trang này 
+   (.container-issue, .container-ANIMAL)
+   đã được chuyển vào global.css vì chúng được dùng chung với index.html.
+   File này chỉ cần ghi đè ảnh Hero.
+*/

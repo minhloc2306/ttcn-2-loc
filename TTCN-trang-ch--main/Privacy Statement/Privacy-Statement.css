@@ -1,0 +1,25 @@
+/* =================================
+   FILE: Privacy-Statement.css
+   Mô tả: Style riêng cho trang Privacy-Statement.html
+   ================================= */
+
+/* Ghi đè ảnh nền Hero cho trang này */
+.hero {
+  background-image: url(../img/2018-0402hvnn002.jpg);
+}
+
+/* nội dung chính */
+.container {
+  max-width: 1400px; /* Giới hạn chiều rộng */
+  margin: 20px auto; /* Căn giữa */
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.article-content p {
+  margin-bottom: 16px;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+}

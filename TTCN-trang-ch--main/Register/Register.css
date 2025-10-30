@@ -1,0 +1,180 @@
+/* =================================
+   FILE: Register.css
+   Mô tả: Style riêng cho trang Register.html (Theme xanh lá)
+   ================================= */
+
+/* Ghi đè ảnh nền Hero cho trang này */
+.hero {
+    background-image: url(../img/2018-0402hvnn002.jpg);
+}
+
+/* PHẦN CODE RIÊNG CỦA TRANG REGISTER */
+.register-container {
+    max-width: 700px; /* Rộng hơn trang Login */
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.register-form {
+    width: 100%;
+}
+
+.register-container h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555;
+    font-weight: 600;
+}
+
+/* Style cho label có dấu sao (*) */
+.form-group label.required::after {
+    content: ' *';
+    color: #f40800; /* Màu đỏ */
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="email"],
+.form-group input[type="tel"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box; /* Thêm để padding không làm vỡ layout */
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #045536; /* Màu xanh lá của theme */
+}
+
+/* Kiểu cho các gợi ý bên dưới input */
+.form-hint {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    margin-top: 5px;
+    padding-left: 2px;
+    line-height: 1.4;
+}
+
+/* Nhóm checkbox */
+.form-checkbox-group {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+/* Kiểu cho các checkbox */
+.form-check {
+    display: flex;
+    align-items: flex-start; /* Dóng hàng trên cùng */
+    margin-bottom: 15px;
+}
+
+.form-check input[type="checkbox"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    margin-top: 3px; /* Căn chỉnh với dòng chữ */
+    flex-shrink: 0;
+}
+
+.form-check label {
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    line-height: 1.5; /* Cho chữ dài xuống dòng đẹp */
+}
+
+.form-check label a {
+    color: #007bff;
+    text-decoration: none;
+}
+.form-check label a:hover {
+    text-decoration: underline;
+}
+
+/* Giả lập reCAPTCHA (Lấy từ file bạn gửi) */
+.recaptcha-placeholder {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.recaptcha-placeholder label {
+    font-size: 0.95em;
+    color: #333;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.recaptcha-placeholder input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+}
+.recaptcha-placeholder img {
+    height: 40px;
+}
+
+/* Style cho các nút (Đã có trong Register.html, nhưng định nghĩa lại cho chắc) */
+.btn-green,
+.btn-white {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    box-sizing: border-box;
+}
+
+/* Nút REGISTER (màu xanh lá) */
+.btn-green {
+    background-color: #045536;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.btn-green:hover {
+    background-color: #033a24;
+}
+
+/* Nút LOGIN (màu trắng) */
+.btn-white {
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.btn-white:hover {
+    background-color: #f8f8f8;
+    border-color: #999;
+}
